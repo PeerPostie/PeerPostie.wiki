@@ -4,7 +4,7 @@ To ensure that we produce high-quality code with a low defect rate:
 2. Refactoring of your code should be done prior to submission 
 3. All code must be tested on localhost and have adequate code coverage prior to being merged.
 4. All code must be reviewed prior to being merged.
-5. React state hooks should be used to replace life cycle hooks.
+5. Use function components instead of class components. Hooks can replace lifecycle methods.
 6. Developers are responsible for refactoring their own blocks of code.
 7. Use prettier to format your code for consistency.
 8. Document your code with comments or Wikis especially if you are bringing in new packages.
