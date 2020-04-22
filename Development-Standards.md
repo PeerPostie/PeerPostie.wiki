@@ -7,4 +7,4 @@ To ensure that we produce high-quality code with a low defect rate:
 5. React state hooks should be used to replace life cycle hooks.
 6. Developers are responsible for refactoring their own blocks of code.
 7. Use prettier to format your code for consistency.
-8. Document your code with comments or WIKIs especially if you are bringing in new packages.
+8. Document your code with comments or Wikis especially if you are bringing in new packages.
